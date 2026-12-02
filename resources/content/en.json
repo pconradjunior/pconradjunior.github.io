@@ -785,6 +785,22 @@
                 {
                     "typeIcon": "fa-brands fa-medium",
                     "typeLabel": "Technical Article",
+                    "title": "Spec-Driven Development in Practice with AI Agents (PT-BR)",
+                    "desc": "How to turn the specification into versioned, verifiable artifacts before code generation, using GitHub Spec Kit, AWS Kiro, and requirements in EARS. Uses Petrux as a case study and proposes three files per delivery — spec.md, plan.md, and tasks.md — so an agent can execute and a reviewer can verify intent.",
+                    "links": [
+                        {
+                            "icon": "fa-brands fa-medium",
+                            "label": "Read on Medium",
+                            "href": "https://medium.com/@pconradjunior/desenvolvimento-orientado-%C3%A0-especifica%C3%A7%C3%A3o-spec-driven-development-na-pr%C3%A1tica-com-agentes-de-ia-474d9218b838",
+                            "title": "Read on Medium",
+                            "action": "url",
+                            "style": "color:#000;"
+                        }
+                    ]
+                },
+                {
+                    "typeIcon": "fa-brands fa-medium",
+                    "typeLabel": "Technical Article",
                     "title": "ChessKids v1.1: Code Migration and Adaptability of a New Chess Engine (PT-BR)",
                     "desc": "How v1.1 modernized ChessKids' foundation (Flutter 3.50/Dart 3.14, the Android toolchain and UI dependencies) and made crisp_chess_engine the default engine at every level — with explicit difficulty calibration, pawn-promotion tests, and an AI whose \"thinking\" pace better communicates what is happening on the board.",
                     "links": [
@@ -1033,6 +1049,22 @@
             "title": "Reflections",
             "desc": "Writing about technology, innovation, career and the role of those who build software.",
             "items": [
+                {
+                    "typeIcon": "fa-brands fa-medium",
+                    "typeLabel": "Reflection",
+                    "title": "The IT Alphabet Soup: Do You Really Know What You're Talking About? (PT-BR)",
+                    "desc": "A reflection on acronyms, anglicisms, and trends in technology: recognizing a term does not mean understanding the concept. It proposes the “coffee test” — explaining SOLID, DSA, TDD, or RAG without relying on other acronyms — and argues for fundamentals, engineering, and business understanding over fashionable vocabulary.",
+                    "links": [
+                        {
+                            "icon": "fa-brands fa-medium",
+                            "label": "Read on Medium",
+                            "href": "https://medium.com/@pconradjunior/a-sopa-de-letrinhas-da-ti-ser%C3%A1-que-voc%C3%AA-sabe-mesmo-o-que-est%C3%A1-falando-bff32e540f15",
+                            "title": "Read on Medium",
+                            "action": "url",
+                            "style": "color:#000;"
+                        }
+                    ]
+                },
                 {
                     "typeIcon": "fa-brands fa-medium",
                     "typeLabel": "Reflection",

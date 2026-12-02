@@ -785,6 +785,22 @@
                 {
                     "typeIcon": "fa-brands fa-medium",
                     "typeLabel": "Artigo Técnico",
+                    "title": "Desenvolvimento Orientado à Especificação (Spec-Driven Development) na prática com agentes de IA",
+                    "desc": "Como transformar a especificação em artefatos versionados e verificáveis antes da geração de código, com Spec Kit (GitHub), Kiro (AWS) e requisitos em EARS. Usa o Petrux como estudo de caso e propõe três arquivos por entrega — spec.md, plan.md e tasks.md — para que um agente execute e um revisor verifique a intenção.",
+                    "links": [
+                        {
+                            "icon": "fa-brands fa-medium",
+                            "label": "Ler no Medium",
+                            "href": "https://medium.com/@pconradjunior/desenvolvimento-orientado-%C3%A0-especifica%C3%A7%C3%A3o-spec-driven-development-na-pr%C3%A1tica-com-agentes-de-ia-474d9218b838",
+                            "title": "Ler no Medium",
+                            "action": "url",
+                            "style": "color:#000;"
+                        }
+                    ]
+                },
+                {
+                    "typeIcon": "fa-brands fa-medium",
+                    "typeLabel": "Artigo Técnico",
                     "title": "ChessKids v1.1: migração de código e adaptabilidade de uma nova engine de xadrez",
                     "desc": "Como a v1.1 modernizou a base do ChessKids (Flutter 3.50/Dart 3.14, toolchain Android e dependências de UI) e consolidou o crisp_chess_engine como motor padrão em todos os níveis — com calibração explícita de dificuldade, testes de promoção de peões e uma IA cujo ritmo de “pensamento” comunica melhor o que acontece no tabuleiro.",
                     "links": [
@@ -1033,6 +1049,22 @@
             "title": "Reflexões",
             "desc": "Textos sobre tecnologia, inovação, carreira e o papel de quem desenvolve software.",
             "items": [
+                {
+                    "typeIcon": "fa-brands fa-medium",
+                    "typeLabel": "Reflexão",
+                    "title": "A sopa de letrinhas da TI: será que você sabe mesmo o que está falando?",
+                    "desc": "Reflexão sobre siglas, anglicismos e tendências na tecnologia: reconhecer um termo não significa compreender o conceito. Propõe o “teste do cafezinho” — explicar SOLID, DSA, TDD ou RAG sem recorrer a outras siglas — e defende fundamentos, engenharia e compreensão do negócio acima do vocabulário da moda.",
+                    "links": [
+                        {
+                            "icon": "fa-brands fa-medium",
+                            "label": "Ler no Medium",
+                            "href": "https://medium.com/@pconradjunior/a-sopa-de-letrinhas-da-ti-ser%C3%A1-que-voc%C3%AA-sabe-mesmo-o-que-est%C3%A1-falando-bff32e540f15",
+                            "title": "Ler no Medium",
+                            "action": "url",
+                            "style": "color:#000;"
+                        }
+                    ]
+                },
                 {
                     "typeIcon": "fa-brands fa-medium",
                     "typeLabel": "Reflexão",
