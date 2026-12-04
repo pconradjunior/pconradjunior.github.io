@@ -60,16 +60,15 @@ for (const page of PAGES) {
   check(html.includes('href="#projects"') && html.includes('href="#contact"'), 'botões apontam para Projetos e Contato');
 
   // ── 6 blocos + rodapé ──
-  const ids = ['home', 'projects', 'contribution', 'about', 'engineering', 'articles', 'career', 'contact'];
+  const ids = ['home', 'projects', 'about', 'engineering', 'career', 'contact'];
   const positions = ids.map(id => html.indexOf(`<section id="${id}"`));
   check(positions.every((p, i) => p > -1 && (i === 0 || p > positions[i - 1])),
-    'ordem: Hero → Projetos → Como contribuo → Sobre → Engenharia → Artigos → Trajetória → Contato');
-  check(html.indexOf('<footer') > positions[7], 'rodapé depois do Contato');
+    'ordem: Hero → Projetos → Sobre → Engenharia → Trajetória → Contato');
+  check(html.indexOf('<footer') > positions[5], 'rodapé depois do Contato');
 
   const h2 = count(html, /<h2 class="lp-section-title">/g);
-  check(h2 === 7, `${h2} headings h2 — seção principal de cada área`);
-  for (const title of [d.projectsSection.sectionTitle, d.contribution.sectionTitle, d.about.sectionTitle, d.engineering.sectionTitle,
-                       d.articleThemes.sectionTitle,
+  check(h2 === 5, `${h2} headings h2 — Projetos, Sobre, Engenharia, Trajetória, Contato`);
+  for (const title of [d.projectsSection.sectionTitle, d.about.sectionTitle, d.engineering.sectionTitle,
                        d.career.sectionTitle, d.contact.sectionTitle]) {
     check(html.includes(`<h2 class="lp-section-title">${title}</h2>`), `h2 preenchido — ${JSON.stringify(title)}`);
   }
@@ -122,9 +121,7 @@ for (const page of PAGES) {
   check(d.about.skills.every(g => html.includes(`<h4 class="lp-skill-group-title">${esc(g.title)}</h4>`)),
     `${d.about.skills.length} grupos de competências com título renderizado`);
   check(html.includes('https://medium.com/@pconradjunior'), 'link para o Medium presente');
-  check(/<section id="articles"/.test(html), 'lista completa de artigos renderizada por temas');
-  check(count(html, /class="lp-article-theme"/g) === 3, '3 flipcards de conhecimento organizado');
-  check(count(html, /<button type="button"[^>]*data-flip-card-trigger/g) === 6, 'cada flipcard tem ações de frente e verso');
+  check(!/<section id="articles"/.test(html), 'lista completa de artigos não renderizada');
 
   // ── posicionamento e engenharia ──
   check(html.includes(`<p class="lp-positioning">${esc(d.hero.positioning)}</p>`), 'posicionamento no hero');
@@ -150,7 +147,7 @@ for (const page of PAGES) {
   }
   const recentCerts = d.certifications.filter(x => x.date >= '2024');
   const olderCerts = d.certifications.filter(x => x.date < '2024');
-  const careerHtml = html.slice(positions[6], positions[7]);
+  const careerHtml = html.slice(positions[4], positions[5]);
   const dialogHtml = html.slice(html.indexOf('<dialog id="careerDialog"'));
   check(recentCerts.length === 5, `${recentCerts.length} certificações de 2024–2026 na lista principal`);
   check(count(careerHtml, /class="lp-cert"/g) === recentCerts.length,
@@ -176,9 +173,9 @@ for (const page of PAGES) {
   check(d.career.publications.every(pub => html.includes(esc(pub.title))), 'publicações tipadas renderizadas');
   check(!d.career.publications.some(pub => /<[^>]+>/.test(pub.title)), 'títulos de publicações sem HTML');
 
-  // ── disclosures nativos: 6 atividades da carreira + 6 estudos de caso ──
+  // ── disclosures nativos: 6 blocos, sem heading dentro de summary ──
   const summaries = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>/g)].map(m => m[1]);
-  check(summaries.length === 12, `${summaries.length} blocos <details> (esperado 12)`);
+  check(summaries.length === 6, `${summaries.length} blocos <details> (esperado 6)`);
   check(summaries.every(s => s.trim().length > 0), 'todos os <summary> têm texto');
   check(!summaries.some(s => /<h[1-6]/i.test(s)), 'nenhum heading dentro de <summary>');
   check(!/lp-cert-map|skillsMap|lp-coauthors|coauthorLabel/i.test(html), 'mapa e nota de coautoria removidos');

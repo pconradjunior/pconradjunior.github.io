@@ -1,11 +1,11 @@
 {
     "meta": {
         "lang": "pt-BR",
-        "description": "Principal Software Engineer com foco em arquitetura, estratégia tecnológica, liderança técnica e mentoria.",
+        "description": "Sistemas institucionais, ERPs com 50+ módulos e apps para Android e iOS. 20+ anos, 50+ projetos, {{downloads}} downloads. Analista de TI na Unipampa.",
         "flagIcon": "resources/images/flags/br.svg",
-        "title": "Pedro Conrad Jr — Principal Software Engineer",
+        "title": "Pedro Conrad Jr — Sistemas e apps desenvolvidos por pessoas, para pessoas",
         "keywords": [
-            "Sistemas institucionais",
+            "sistemas institucionais",
             "ERP",
             "CodeIgniter",
             "Flutter",
@@ -20,7 +20,6 @@
     "nav": {
         "brand": "Pedro Conrad Jr",
         "projects": "Projetos",
-        "contribution": "Como contribuo",
         "about": "Sobre",
         "career": "Trajetória Profissional",
         "contact": "Contato",
@@ -30,58 +29,12 @@
     },
     "hero": {
         "title": "Sistemas desenvolvidos por pessoas, para pessoas",
-        "role": "Principal Software Engineer",
-        "positioning": "Arquitetura de software · Estratégia tecnológica · Liderança técnica",
+        "role": "Desenvolvedor de sistemas institucionais e apps mobile",
+        "positioning": "Engenheiro de Software | Desenvolvedor Full Stack | Arquiteto de Software",
         "stack": "PHP · CodeIgniter · MySQL · Flutter · Dart",
-        "description": "Conecto direção, arquitetura e pessoas para evoluir sistemas institucionais complexos com decisões técnicas sustentáveis.",
+        "description": "Desenvolvedor de sistemas institucionais e apps mobile. PHP, CodeIgniter, MySQL, Flutter e Dart. Analista de TI na Unipampa.",
         "btnProjects": "Ver projetos",
         "btnContact": "Contato"
-    },
-    "contribution": {
-        "sectionTitle": "Como contribuo",
-        "intro": "Transformo contexto de negócio em direção técnica, alinhando arquitetura, capacidade da equipe e evolução sustentável dos sistemas.",
-        "items": [
-            {
-                "title": "Assessoria técnica à direção",
-                "text": "Traduzo riscos, trade-offs e possibilidades técnicas para apoiar decisões estratégicas com clareza."
-            },
-            {
-                "title": "Arquitetura e modernização",
-                "text": "Estruturo soluções, integrações e planos de evolução de sistemas legados sem perder a continuidade operacional."
-            },
-            {
-                "title": "Mentoria e treinamentos",
-                "text": "Desenvolvo profissionais por meio de mentoria, formação técnica e orientação prática no trabalho cotidiano."
-            },
-            {
-                "title": "Avaliação de tecnologias",
-                "text": "Analiso alternativas, critérios de adoção e impactos para selecionar tecnologias coerentes com contexto e objetivos."
-            }
-        ]
-    },
-    "articleThemes": {
-        "sectionTitle": "Conhecimento organizado",
-        "intro": "Artigos reunidos por temas que mostram como conecto arquitetura, liderança e execução tecnológica.",
-        "flipLabel": "Ver artigos",
-        "backLabel": "Voltar",
-        "readLabel": "Artigos",
-        "items": [
-            {
-                "title": "Arquitetura e estratégia",
-                "text": "Decisões técnicas, modernização, agentes de IA e engenharia orientada à especificação.",
-                "group": "technicalArticles"
-            },
-            {
-                "title": "Liderança e mentoria",
-                "text": "Comunicação, gestão de equipes, desenvolvimento profissional e trabalho humano em tecnologia.",
-                "group": "career"
-            },
-            {
-                "title": "Aprendizado e reflexão",
-                "text": "Carreira, inteligência artificial e os limites entre método, pessoas e entrega.",
-                "group": "reflections"
-            }
-        ]
     },
     "stats": [
         {
@@ -103,13 +56,6 @@
             "title": "App Unipampa",
             "desc": "Aplicativo oficial da Unipampa com serviços acadêmicos e informações institucionais. Android e iOS.",
             "metric": "{{unipampaDownloads}} downloads",
-            "caseStudy": {
-                "context": "Portal institucional que precisava estar acessível a uma comunidade acadêmica diversa em dispositivos Android e iOS.",
-                "problem": "Centralizar serviços e informações acadêmicas em uma experiência mobile integrada.",
-                "responsibility": "Atuei no levantamento de necessidades, análise, implementação e integração com os sistemas institucionais.",
-                "decisions": "Adotei Flutter para uma base multiplataforma e priorizei acesso a serviços relevantes à comunidade universitária.",
-                "results": "Aplicativo publicado para Android e iOS, disponível como canal institucional de informação e serviços."
-            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -139,13 +85,6 @@
             "title": "GURI – ERP",
             "desc": "ERP institucional com mais de 50 módulos integrados para gestão acadêmica e administrativa. Atuação em análise, desenvolvimento e arquitetura.",
             "metric": "50+ módulos integrados",
-            "caseStudy": {
-                "context": "Ambiente institucional com processos acadêmicos e administrativos distribuídos em áreas interdependentes.",
-                "problem": "Integrar funcionalidades em um ERP consistente, mantido ao longo de muitos ciclos institucionais.",
-                "responsibility": "Contribuí com análise, desenvolvimento, arquitetura e evolução técnica do sistema.",
-                "decisions": "Organizei capacidades por módulos integrados e tratei dados relacionais e fluxos institucionais como elementos centrais da solução.",
-                "results": "ERP com mais de 50 módulos integrados apoiando gestão acadêmica e administrativa."
-            },
             "links": []
         },
         {
@@ -153,13 +92,6 @@
             "title": "PhisiCalc",
             "desc": "Ferramenta de cálculo de composição corporal para profissionais de educação física e saúde.",
             "metric": "{{phisicalcDownloads}} downloads",
-            "caseStudy": {
-                "context": "Profissionais de educação física e saúde precisavam de cálculos corporais rápidos em contexto mobile.",
-                "problem": "Simplificar fórmulas e a entrada de dados sem transformar o aplicativo em uma interface complexa.",
-                "responsibility": "Conduzi o projeto, incluindo especificação funcional, implementação e publicação.",
-                "decisions": "Priorizei uma interface direta, cálculos locais e uma distribuição via Android.",
-                "results": "Aplicativo publicado na Play Store e mantido como ferramenta prática para cálculos de composição corporal."
-            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -175,13 +107,6 @@
             "title": "ChessKids",
             "desc": "Xadrez educativo para crianças, offline e sem anúncios, com IA e níveis de dificuldade.",
             "metric": "{{chesskidsDownloads}} downloads",
-            "caseStudy": {
-                "context": "Jovens aprendizes precisavam de uma experiência educativa de xadrez utilizável sem conexão contínua.",
-                "problem": "Combinar jogo, adaptação de dificuldade e uma experiência apropriada a crianças.",
-                "responsibility": "Fui responsável pelo produto, pela evolução técnica e pelas decisões de interface e engine.",
-                "decisions": "Mantive funcionamento offline, sem anúncios, e evoluí a engine e os níveis de dificuldade de forma incremental.",
-                "results": "Produto publicado na Play Store com IA de xadrez, níveis de dificuldade e operação offline."
-            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -204,13 +129,6 @@
             "title": "SisPPA",
             "desc": "Sistema de pontuação da produção acadêmica, publicado no WTICIFES 2026.",
             "metric": "WTICIFES 2026",
-            "caseStudy": {
-                "context": "A gestão da produção acadêmica dependia de regras e planilhas que precisavam ganhar transparência e rastreabilidade.",
-                "problem": "Automatizar validação e pontuação sem afastar a solução da lógica institucional existente.",
-                "responsibility": "Atuei na arquitetura, engenharia reversa da regra expressa em planilha e implementação do sistema.",
-                "decisions": "Adotei MVC, padrões de projeto e engenharia reversa para transformar critérios em estrutura de software verificável.",
-                "results": "Sistema publicado como trabalho acadêmico no WTICIFES 2026."
-            },
             "links": [
                 {
                     "icon": "fa fa-file-pdf",
@@ -226,13 +144,6 @@
             "title": "REx: Research Explorer",
             "desc": "Extensão que identifica ISSNs e permite comparar a classificação Qualis CAPES de diferentes quadriênios diretamente na página acadêmica.",
             "metric": "Chrome · Edge · Firefox",
-            "caseStudy": {
-                "context": "Pesquisadores precisavam consultar informações Qualis durante a leitura de páginas acadêmicas.",
-                "problem": "Reduzir a troca manual de contexto entre páginas públicas e a consulta de classificações.",
-                "responsibility": "Conduzi concepção, implementação, distribuição e documentação da extensão.",
-                "decisions": "Implementei uma camada no navegador, identificação automática de ISSNs e comparação entre quadriênios.",
-                "results": "Ferramenta disponível para Chrome, Edge e Firefox, com página própria de projeto e artigo técnico."
-            },
             "links": [
                 {
                     "icon": "fa fa-info-circle",
