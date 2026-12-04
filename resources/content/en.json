@@ -1,9 +1,9 @@
 {
     "meta": {
         "lang": "en",
-        "description": "Institutional systems, ERPs with 50+ modules and Android/iOS apps. 20+ years, 50+ projects, {{downloads}} downloads. IT analyst at Unipampa.",
+        "description": "Principal Software Engineer focused on software architecture, technology strategy, technical leadership and mentoring.",
         "flagIcon": "resources/images/flags/us.svg",
-        "title": "Pedro Conrad Jr — Systems and apps developed by people, for people",
+        "title": "Pedro Conrad Jr — Principal Software Engineer",
         "keywords": [
             "institutional systems",
             "ERP",
@@ -20,6 +20,7 @@
     "nav": {
         "brand": "Pedro Conrad Jr",
         "projects": "Projects",
+        "contribution": "How I contribute",
         "about": "About",
         "career": "Career",
         "contact": "Contact",
@@ -29,12 +30,58 @@
     },
     "hero": {
         "title": "Systems built by people, for people",
-        "role": "Developer of institutional systems and mobile apps",
-        "positioning": "Software Engineer | Full Stack Developer | Software Architect",
+        "role": "Principal Software Engineer",
+        "positioning": "Software architecture · Technology strategy · Technical leadership",
         "stack": "PHP · CodeIgniter · MySQL · Flutter · Dart",
-        "description": "Developer of institutional systems and mobile apps. PHP, CodeIgniter, MySQL, Flutter and Dart. IT analyst at Unipampa.",
+        "description": "I connect leadership, architecture and people to evolve complex institutional systems through sustainable technical decisions.",
         "btnProjects": "See projects",
         "btnContact": "Contact"
+    },
+    "contribution": {
+        "sectionTitle": "How I contribute",
+        "intro": "I turn business context into technical direction, aligning architecture, team capabilities and sustainable system evolution.",
+        "items": [
+            {
+                "title": "Technical advisory to leadership",
+                "text": "I translate risks, trade-offs and technical possibilities into clear guidance for strategic decisions."
+            },
+            {
+                "title": "Architecture and modernization",
+                "text": "I structure solutions, integrations and evolution plans for legacy systems without disrupting operations."
+            },
+            {
+                "title": "Mentoring and training",
+                "text": "I develop professionals through mentoring, technical training and practical guidance in day-to-day work."
+            },
+            {
+                "title": "Technology assessment",
+                "text": "I evaluate alternatives, adoption criteria and impacts to select technologies aligned with context and goals."
+            }
+        ]
+    },
+    "articleThemes": {
+        "sectionTitle": "Organized knowledge",
+        "intro": "Articles grouped around themes that show how I connect architecture, leadership and technology delivery.",
+        "flipLabel": "View articles",
+        "backLabel": "Back",
+        "readLabel": "Articles",
+        "items": [
+            {
+                "title": "Architecture and strategy",
+                "text": "Technical decisions, modernization, AI agents and specification-driven engineering.",
+                "group": "technicalArticles"
+            },
+            {
+                "title": "Leadership and mentoring",
+                "text": "Communication, team management, professional development and human-centered technology work.",
+                "group": "career"
+            },
+            {
+                "title": "Learning and reflection",
+                "text": "Career, artificial intelligence and the boundaries between method, people and delivery.",
+                "group": "reflections"
+            }
+        ]
     },
     "stats": [
         {
@@ -56,6 +103,13 @@
             "title": "App Unipampa",
             "desc": "Official Unipampa app with academic services and institutional information. Android and iOS.",
             "metric": "{{unipampaDownloads}} downloads",
+            "caseStudy": {
+                "context": "An institutional portal needed to reach a diverse academic community across Android and iOS devices.",
+                "problem": "Centralize academic services and institutional information in an integrated mobile experience.",
+                "responsibility": "I contributed to requirements analysis, implementation and integration with institutional systems.",
+                "decisions": "I adopted Flutter for a cross-platform codebase and prioritized services relevant to the university community.",
+                "results": "The app was published for Android and iOS as an institutional channel for information and services."
+            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -85,6 +139,13 @@
             "title": "GURI – ERP",
             "desc": "Institutional ERP with over 50 integrated modules for academic and administrative management. Worked on analysis, development and architecture.",
             "metric": "50+ integrated modules",
+            "caseStudy": {
+                "context": "An institutional environment with academic and administrative processes distributed across interdependent areas.",
+                "problem": "Integrate capabilities into a consistent ERP maintained across multiple institutional cycles.",
+                "responsibility": "I contributed to analysis, development, architecture and the system's technical evolution.",
+                "decisions": "I organized capabilities into integrated modules and treated relational data and institutional workflows as core solution elements.",
+                "results": "The ERP contains over 50 integrated modules supporting academic and administrative management."
+            },
             "links": []
         },
         {
@@ -92,6 +153,13 @@
             "title": "PhisiCalc",
             "desc": "Body composition calculation tool for physical education and health professionals.",
             "metric": "{{phisicalcDownloads}} downloads",
+            "caseStudy": {
+                "context": "Physical education and health professionals needed fast body-composition calculations on mobile.",
+                "problem": "Simplify formulas and data entry without making the app unnecessarily complex.",
+                "responsibility": "I led the project, including functional specification, implementation and publication.",
+                "decisions": "I prioritized a direct interface, local calculations and Android distribution.",
+                "results": "The app was published on Google Play as a practical tool for body-composition calculations."
+            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -107,6 +175,13 @@
             "title": "ChessKids",
             "desc": "Educational chess for children, offline and ad-free, with AI and difficulty levels.",
             "metric": "{{chesskidsDownloads}} downloads",
+            "caseStudy": {
+                "context": "Young learners needed an educational chess experience that could work without a continuous connection.",
+                "problem": "Combine play, difficulty adaptation and an experience appropriate for children.",
+                "responsibility": "I was responsible for the product, technical evolution and interface and engine decisions.",
+                "decisions": "I kept the app offline and ad-free, evolving the engine and difficulty levels incrementally.",
+                "results": "The product was published on Google Play with a chess engine, difficulty levels and offline operation."
+            },
             "links": [
                 {
                     "icon": "fa-brands fa-google-play",
@@ -129,6 +204,13 @@
             "title": "SisPPA",
             "desc": "Academic production scoring system, published at WTICIFES 2026.",
             "metric": "WTICIFES 2026",
+            "caseStudy": {
+                "context": "Academic output management relied on rules and spreadsheets that needed greater transparency and traceability.",
+                "problem": "Automate validation and scoring without disconnecting the solution from existing institutional rules.",
+                "responsibility": "I worked on architecture, reverse engineering of spreadsheet rules and system implementation.",
+                "decisions": "I adopted MVC, software design patterns and reverse engineering to turn criteria into a verifiable software structure.",
+                "results": "The system was published as an academic paper at WTICIFES 2026."
+            },
             "links": [
                 {
                     "icon": "fa fa-file-pdf",
@@ -144,6 +226,13 @@
             "title": "REx: Research Explorer",
             "desc": "Extension that identifies ISSNs and lets you compare Qualis CAPES ratings across different quadriennia directly on the academic page.",
             "metric": "Chrome · Edge · Firefox",
+            "caseStudy": {
+                "context": "Researchers needed Qualis information while reading academic pages.",
+                "problem": "Reduce manual context switching between public pages and classification queries.",
+                "responsibility": "I led the concept, implementation, distribution and documentation.",
+                "decisions": "I implemented a browser layer, automatic ISSN identification and cross-quadriennium comparison.",
+                "results": "The tool is available for Chrome, Edge and Firefox, with its own project page and technical article."
+            },
             "links": [
                 {
                     "icon": "fa fa-info-circle",

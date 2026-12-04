@@ -383,6 +383,37 @@ img {
     flex: 1;
 }
 
+.lp-case-study {
+    margin-top: 0.25rem;
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+}
+
+.lp-case-study summary {
+    cursor: pointer;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.lp-case-study dl {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0.85rem 0 0;
+}
+
+.lp-case-study dt {
+    color: var(--navy);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.lp-case-study dd {
+    margin: 0 0 0.45rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
 .lp-card-metric {
     align-self: flex-start;
     background: #ECFEFF;
@@ -672,6 +703,144 @@ img {
 
 .lp-engineering-link a {
     font-weight: 700;
+}
+
+/* ───────────── Como contribuo ───────────── */
+
+.lp-contribution-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.lp-contribution-item {
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--cyan);
+    border-radius: 10px;
+    background: var(--surface);
+    padding: 1.5rem;
+}
+
+.lp-contribution-number {
+    color: var(--cyan-text);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.lp-contribution-item h3 {
+    margin: 0.75rem 0 0.5rem;
+    color: var(--navy);
+    font-size: 1.05rem;
+}
+
+.lp-contribution-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+/* ───────────── Temas dos artigos ───────────── */
+
+.lp-article-themes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.lp-article-theme {
+    min-height: 360px;
+    perspective: 1200px;
+}
+
+.lp-article-flipper {
+    position: relative;
+    height: 360px;
+    transform-style: preserve-3d;
+    transition: transform 0.55s ease;
+}
+
+.lp-article-theme.is-flipped .lp-article-flipper {
+    transform: rotateY(180deg);
+}
+
+.lp-article-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    background: var(--surface);
+}
+
+.lp-article-front {
+    border-top: 3px solid var(--blue);
+}
+
+.lp-article-back {
+    border-top: 3px solid var(--cyan);
+    transform: rotateY(180deg);
+}
+
+.lp-article-face h3 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.lp-article-front p {
+    margin: 1rem 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.lp-article-back ul {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0.5rem 0 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.lp-article-back li a {
+    color: var(--blue);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.lp-article-readmore {
+    margin: 0.75rem 0 0.25rem;
+    color: var(--cyan-text);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.lp-flip-button {
+    align-self: flex-start;
+    margin-top: auto;
+    border: 0;
+    padding: 0.65rem 0;
+    background: none;
+    color: var(--blue);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lp-flip-back {
+    margin-top: auto;
+}
+
+.lp-article-theme:focus-within .lp-article-face {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16);
 }
 
 /* ───────────── Trajetória profissional ───────────── */
@@ -1514,6 +1683,14 @@ img {
         gap: 1rem;
     }
 
+    .lp-contribution-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lp-article-themes {
+        grid-template-columns: 1fr;
+    }
+
     .lp-footer-grid {
         grid-template-columns: 1.3fr 1fr 1fr;
     }
@@ -1586,6 +1763,10 @@ img {
         grid-template-columns: 1fr;
     }
 
+    .lp-contribution-grid {
+        grid-template-columns: 1fr;
+    }
+
     .lp-footer-grid {
         grid-template-columns: 1fr;
         gap: 1.5rem;
@@ -1641,7 +1822,8 @@ img {
     }
 
     .lp-btn,
-    .lp-card {
+    .lp-card,
+    .lp-article-flipper {
         transition: none;
     }
 }

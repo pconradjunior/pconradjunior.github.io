@@ -166,11 +166,23 @@ function renderLinks(links) {
 }
 
 function renderFeatured(item, d) {
+    const cs = item.caseStudy;
+    const caseStudy = cs ? `<details class="lp-case-study">
+        <summary>${esc(d.caseStudyLabel || (d.meta.lang === 'en' ? 'View case study' : 'Ver estudo de caso'))}</summary>
+        <dl>
+          <dt>${esc(d.meta.lang === 'en' ? 'Context' : 'Contexto')}</dt><dd>${esc(cs.context)}</dd>
+          <dt>${esc(d.meta.lang === 'en' ? 'Problem' : 'Problema')}</dt><dd>${esc(cs.problem)}</dd>
+          <dt>${esc(d.meta.lang === 'en' ? 'Responsibility' : 'Minha responsabilidade')}</dt><dd>${esc(cs.responsibility)}</dd>
+          <dt>${esc(d.meta.lang === 'en' ? 'Decisions' : 'Decisões')}</dt><dd>${esc(cs.decisions)}</dd>
+          <dt>${esc(d.meta.lang === 'en' ? 'Results' : 'Resultados')}</dt><dd>${esc(cs.results)}</dd>
+        </dl>
+      </details>` : '';
     return `<article class="lp-card">
         <span class="lp-card-type">${esc(item.type)}</span>
         <h3 class="lp-card-title">${esc(item.title)}</h3>
         <p class="lp-card-desc">${esc(item.desc)}</p>
         <span class="lp-card-metric">${esc(fill(item.metric, d))}</span>
+        ${caseStudy}
         ${renderLinks(item.links)}
       </article>`;
 }
@@ -271,6 +283,7 @@ export function renderHeader(d, lang) {
           <a href="#home" class="lp-logo">${logoSvg()} ${esc(n.brand)}</a>
           <div class="lp-nav-links" id="navLinks">
             <a href="#projects">${esc(n.projects)}</a>
+            <a href="#contribution">${esc(n.contribution)}</a>
             <a href="#about">${esc(n.about)}</a>
             <a href="#career">${esc(n.career)}</a>
             <a href="#contact">${esc(n.contact)}</a>
@@ -284,7 +297,7 @@ export function renderHeader(d, lang) {
 }
 
 export function renderMain(d) {
-  const s = d.projectsSection, a = d.about, e = d.engineering, k = d.career, c = d.contact;
+  const s = d.projectsSection, co = d.contribution, at = d.articleThemes, a = d.about, e = d.engineering, k = d.career, c = d.contact;
   const recentCerts = d.certifications.filter(x => x.date >= '2024');
   const olderCerts = d.certifications.filter(x => x.date < '2024');
 
@@ -321,6 +334,20 @@ export function renderMain(d) {
           <p class="lp-section-intro">${esc(s.intro)}</p>
           <div class="lp-grid">${cards}</div>
           <p class="lp-archive"><a href="${esc(href(s.archiveHref))}" target="_blank" rel="noopener noreferrer">${esc(s.archiveLabel)} →</a><span class="lp-archive-sep" aria-hidden="true">·</span><a href="${esc(href(s.storeHref))}" target="_blank" rel="noopener noreferrer">${esc(s.storeLabel)} →</a></p>
+        </div>
+      </section>
+
+      <section id="contribution" class="lp-section lp-section-alt">
+        <div class="lp-container">
+          <h2 class="lp-section-title">${esc(co.sectionTitle)}</h2>
+          <p class="lp-section-intro">${esc(co.intro)}</p>
+          <div class="lp-contribution-grid">
+            ${co.items.map((item, index) => `<article class="lp-contribution-item">
+              <span class="lp-contribution-number">${String(index + 1).padStart(2, '0')}</span>
+              <h3>${esc(item.title)}</h3>
+              <p>${esc(item.text)}</p>
+            </article>`).join('')}
+          </div>
         </div>
       </section>
 
@@ -363,6 +390,37 @@ export function renderMain(d) {
             </article>`).join('')}
           </div>
           <p class="lp-engineering-link"><a href="${esc(e.linkHref)}" target="_blank" rel="noopener noreferrer">${esc(e.linkLabel)} →</a></p>
+        </div>
+      </section>
+
+      <section id="articles" class="lp-section">
+        <div class="lp-container">
+          <h2 class="lp-section-title">${esc(at.sectionTitle)}</h2>
+          <p class="lp-section-intro">${esc(at.intro)}</p>
+          <div class="lp-article-themes">
+            ${at.items.map(theme => {
+              const articles = d.projects[theme.group]?.items ?? [];
+              return `<article class="lp-article-theme" data-article-flip>
+                <div class="lp-article-flipper">
+                  <div class="lp-article-face lp-article-front">
+                    <h3>${esc(theme.title)}</h3>
+                    <p>${esc(theme.text)}</p>
+                    <button type="button" class="lp-flip-button" data-flip-card-trigger aria-pressed="false" aria-label="${esc(at.flipLabel)}: ${esc(theme.title)}" onclick="const c=this.closest('[data-article-flip]'); c.classList.toggle('is-flipped'); c.querySelectorAll('[data-flip-card-trigger]').forEach(b=>b.setAttribute('aria-pressed',c.classList.contains('is-flipped'))); c.querySelector('.lp-flip-back')?.focus({preventScroll:true})">${esc(at.flipLabel)} <span aria-hidden="true">→</span></button>
+                  </div>
+                  <div class="lp-article-face lp-article-back">
+                    <h3>${esc(theme.title)}</h3>
+                    <p class="lp-article-readmore">${esc(at.readLabel)}</p>
+                    <ul>
+                      ${articles.slice(0, 4).map(article => `<li>
+                        <a href="${esc(href(article.links?.[0]?.href))}"${external(article.links?.[0]?.href)}>${esc(article.title)}</a>
+                      </li>`).join('')}
+                    </ul>
+                    <button type="button" class="lp-flip-button lp-flip-back" data-flip-card-trigger aria-pressed="true" aria-label="${esc(at.backLabel)}: ${esc(theme.title)}" onclick="const c=this.closest('[data-article-flip]'); c.classList.toggle('is-flipped'); c.querySelectorAll('[data-flip-card-trigger]').forEach(b=>b.setAttribute('aria-pressed',c.classList.contains('is-flipped'))); c.querySelector('.lp-article-front [data-flip-card-trigger]')?.focus({preventScroll:true})"><span aria-hidden="true">←</span> ${esc(at.backLabel)}</button>
+                  </div>
+                </div>
+              </article>`;
+            }).join('')}
+          </div>
         </div>
       </section>
 

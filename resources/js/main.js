@@ -248,6 +248,31 @@ const ProfileDialog = (() => {
 })();
 
 /* ============================================================
+   2e. ARTICLE FLIPCARDS
+   ============================================================ */
+
+const ArticleFlipCards = (() => {
+    function init() {
+        document.querySelectorAll('[data-article-flip] [data-flip-card-trigger]').forEach(trigger => {
+            if (trigger.dataset.flipBound === 'true') return;
+            trigger.dataset.flipBound = 'true';
+            trigger.addEventListener('click', () => {
+                const card = trigger.closest('[data-article-flip]');
+                const flipped = card.classList.toggle('is-flipped');
+                card.querySelectorAll('[data-flip-card-trigger]').forEach(button => {
+                    button.setAttribute('aria-pressed', String(flipped));
+                });
+
+                const target = card.querySelector(flipped ? '.lp-flip-back' : '.lp-article-front [data-flip-card-trigger]');
+                target?.focus({ preventScroll: true });
+            });
+        });
+    }
+
+    return { init };
+})();
+
+/* ============================================================
    3. I18N
    ============================================================ */
 
@@ -314,6 +339,7 @@ const I18n = (() => {
         Modals.init();
         CareerDialog.init();
         ProfileDialog.init();
+        ArticleFlipCards.init();
         updateHead(d, lang);
     }
 
@@ -361,5 +387,6 @@ document.addEventListener('DOMContentLoaded', () => {
     ImageModal.init();
     CareerDialog.init();
     ProfileDialog.init();
+    ArticleFlipCards.init();
     I18n.init();
 });
